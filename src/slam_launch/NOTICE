@@ -1,0 +1,27 @@
+This package includes a modified copy of the following file from Navigation2:
+
+  nav2_bringup/launch/navigation_launch.py
+  https://github.com/ros-navigation/navigation2/blob/main/nav2_bringup/launch/navigation_launch.py
+
+Copyright (c) 2018 Intel Corporation
+
+The copied file and its modifications are distributed under the Apache License,
+Version 2.0. See LICENSE-APACHE-2.0 in this directory.
+
+This package also includes a file derived from Navigation2:
+
+  src/slam_launch/launch/bringup_nav2_launch.py
+  https://github.com/ros-navigation/navigation2
+
+The file is distributed under the Apache License, Version 2.0.
+See LICENSE-APACHE-2.0 in this directory.
+
+This package also includes a copy derived from the following file from RTAB-Map:
+
+  rtabmap_launch/launch/rtabmap.launch.py
+  https://github.com/introlab/rtabmap_ros/blob/ros2/rtabmap_launch/launch/rtabmap.launch.py
+
+Copyright (c) 2010-2016, Mathieu Labbe - IntRoLab - Universite de Sherbrooke
+
+The copied file is distributed under the BSD 3-Clause License.
+See LICENSE-BSD-3-CLAUSE in this directory.

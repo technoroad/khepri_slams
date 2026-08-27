@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<robot name="khepri_custom" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find khepri_description)/urdf/khepri.xacro" />
+  <xacro:include filename="$(find realsense2_description)/urdf/_d435i.urdf.xacro" />
+  <xacro:property name="camera_name"   value="camera"/>
+
+  <xacro:sensor_d435i parent="base_footprint" name="camera"
+    use_nominal_extrinsics="true">
+    <origin xyz="0.2 0 0.335" rpy="0 0 0" />
+  </xacro:sensor_d435i>
+
+  <!-- d435i IMU frame -->
+  <link name="${camera_name}_imu_frame" />
+  <joint name="${camera_name}_imu_frame_joint" type="fixed">
+    <parent link="${camera_name}_gyro_frame" />
+    <child link="${camera_name}_imu_frame" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+
+  <link name="${camera_name}_imu_optical_frame" />
+  <joint name="${camera_name}_imu_optical_frame_joint" type="fixed">
+    <parent link="${camera_name}_imu_frame" />
+    <child link="${camera_name}_imu_optical_frame" />
+    <origin xyz="0 0 0" rpy="${-3.141592/2} 0 ${-3.141592/2}" />
+  </joint>
+
+  <!-- livox mid360 frame -->
+  <link name="livox_frame" />
+  <joint name="livox_joint" type="fixed">
+    <parent link="base_footprint" />
+    <child link="livox_frame" />
+    <origin xyz="0.2 0 0.35" rpy="0 0 0" />
+  </joint>
+</robot>

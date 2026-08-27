@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>slam_launch</name>
+  <version>1.0.0</version>
+  <description>Launch files and configurations for Khepri SLAM and navigation.</description>
+  <maintainer email="yokoyama@techno-road.com">yokoyama</maintainer>
+  <license>MIT</license>
+  <license>Apache-2.0</license>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>teleop_twist_joy</depend>
+  <depend>joy_linux</depend>
+  <depend>rtabmap_ros</depend>
+  <depend>realsense2_camera</depend>
+  <depend>imu_filter_madgwick</depend>
+  <depend>nav2_common</depend>
+  <depend>nav2_bringup</depend>
+  <depend>navigation2</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

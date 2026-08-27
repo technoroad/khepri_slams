@@ -1,0 +1,9 @@
+build/
+install/
+log/
+Log/
+.codex/
+.agents/
+# tmemo/
+__pycache__/
+*.pyc
