@@ -191,11 +191,11 @@ sed -i -E '39,45s/dense_publish_en: false/dense_publish_en: true/' ~/khepri_slam
 
 # lidar_slam_ros2
 cd ~/khepri_slams/src
-[ -d lidar_slam_ros2 ] || git clone https://github.com/rsasaki0109/lidar_slam_ros2.git -b jazzy --recursive
+[ -d lidar_slam_ros2 ] || git clone https://github.com/technoroad/lidar_slam_ros2.git -b technoroad/jazzy --recursive
 
 # lidar_localization_ros2
 cd ~/khepri_slams/src
-[ -d lidar_localization_ros2 ] || git clone https://github.com/rsasaki0109/lidar_localization_ros2.git --recursive
+[ -d lidar_localization_ros2 ] || git clone https://github.com/technoroad/lidar_localization_ros2.git --recursive
 cd lidar_localization_ros2
 git checkout 7204195a10ad3382c7833753a3d4bf83dec4c1c9
 
